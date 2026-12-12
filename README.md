@@ -104,6 +104,18 @@ CodeAlpha_EDA_Task2/
 
 5. Open `notebooks/01_data_understanding.ipynb` and run all cells.
 
+                          or 
+## How to Run the Project
+
+1. Clone or download this repository.
+2. Make sure the project folder structure remains unchanged.
+3. Install the required Python libraries.
+4. Open the Jupyter Notebook inside the `notebooks` folder.
+5. Run the notebook cells.
+
+**Dataset:** The Sample Superstore dataset is provided in the `dataset` folder. The notebook loads it using a relative file path.
+
+
 ## 9. Conclusion
 
 This project provided practical experience in Exploratory Data Analysis using Python. It helped develop skills in data understanding, statistical analysis, data exploration, correlation analysis, outlier detection, and extracting meaningful business insights.
